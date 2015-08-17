@@ -32,7 +32,11 @@ Useful commands
 
    Potentially useful p2 bash scripts
 
- - Write custom script to download, repackage, and generate pom's for all the dependencies and packages. 
+ - p2 ant tasks: http://help.eclipse.org/juno/topic/org.eclipse.platform.doc.isv/guide/p2_repositorytasks.htm
+
+   Another view of their API
+
+ - Write custom bash script to download, repackage, and generate pom's for all the dependencies and packages. 
    - Pros
      - Can do this now without having to figure out how extract them from p2
      - Doesn't sound too mentally difficult
@@ -41,7 +45,13 @@ Useful commands
      - Time consuming to do for every new eclipse release, especially the dev-releases repository
      - Most likely will be fragile as future p2/tycho versions could change their internal format
 
-
+ - Write custom Java CLI app that calls the p2, tycho, and Maven API's directly
+   - Pros
+     - Gives 100% control of the whole process with a lot less magic
+   - Cons
+     - Takes even more time to write against the internal Java API
+     - More complicated than a bash script
+     - The internal API might change more in the future than the external CLI api
 
 ##Dead ends
  - https://github.com/reficio/p2-maven-plugin
